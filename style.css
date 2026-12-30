@@ -1,0 +1,22 @@
+@font-face{font-family:Lilita;src:url(fonts/LilitaOne-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+:root{--night:#1b2467;--dusk:#2f52be;--lamp:#ffc23c;--snow:#f3f7ff;--ink:#23265a;--truck:#ff6a12}
+body{margin:0;background:var(--snow);color:var(--ink);font:18px/1.6 system-ui,-apple-system,sans-serif}
+h1,h2,h3,.get{font-family:Lilita,system-ui,sans-serif;font-weight:400;line-height:1.15}
+a{color:var(--dusk)}
+.top{display:flex;gap:22px;align-items:center;padding:14px max(20px,calc(50vw - 560px));background:var(--night);color:#fff}
+.top a{color:#fff;text-decoration:none}.top .home{display:flex;gap:10px;align-items:center;margin-right:auto;font-family:Lilita;font-size:22px}.top img{border-radius:10px}
+.scene{position:relative;background:var(--night)}
+.scene>img{display:block;width:100%;max-height:78vh;object-fit:cover;object-position:50% 40%}
+.start{background:linear-gradient(var(--night),var(--dusk));color:#fff;text-align:center;padding:34px 20px 88px}
+.start img{width:min(520px,82vw)}.start p{max-width:620px;margin:14px auto 24px;font-size:20px}
+.get{display:inline-block;background:var(--lamp);color:#4a2400;font-size:24px;padding:16px 34px;border-radius:40px;text-decoration:none;box-shadow:0 6px 0 #d98a12}
+.drift{height:70px;margin-top:-69px;background:var(--snow);border-radius:50% 50% 0 0/100% 100% 0 0;position:relative}
+main{max-width:1120px;margin:auto;padding:10px 20px 60px}
+h2{font-size:clamp(30px,4.4vw,46px);margin:50px 0 10px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin:54px 0}.row:nth-of-type(even)>div{order:2}
+.row img,.places img{width:100%;border-radius:22px;display:block;box-shadow:0 10px 30px #1b246733}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.places h3{font-size:25px;margin:16px 0 4px}.places p{margin:0}
+.page{max-width:760px;margin:auto;padding:30px 20px 70px}.page h3{font-size:24px;margin:30px 0 4px}
+footer{background:var(--night);color:#cfd8ff;text-align:center;padding:26px 20px}footer a{color:#fff;margin:0 10px}
+@media(max-width:760px){.row,.places{grid-template-columns:1fr}.row:nth-of-type(even)>div{order:0}.top{gap:14px}}
